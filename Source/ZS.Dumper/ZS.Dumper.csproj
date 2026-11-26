@@ -1,0 +1,23 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <UseWPF>true</UseWPF>
+    <AssemblyName>ZS Dumper</AssemblyName>
+    <RootNamespace>ZsDumper</RootNamespace>
+    <Version>1.0.0</Version>
+    <Company>quangbaong (BANNEI)</Company>
+    <Authors>quangbaong (BANNEI)</Authors>
+    <Copyright>Copyright © 2026 quangbaong (BANNEI)</Copyright>
+    <Product>ZS Dumper</Product>
+    <Description>ZingSpeed Mobile libil2cpp.so (multi-section AES/XOR/16KB) and global-metadata.dat decryptor and IL2CPP v24.5 dumper.</Description>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <IncludeNativeLibrariesForSelfExtract>true</IncludeNativeLibrariesForSelfExtract>
+    <EnableCompressionInSingleFile>true</EnableCompressionInSingleFile>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="../Il2CppDumper.Core/Il2CppDumper.Core.csproj" />
+  </ItemGroup>
+</Project>

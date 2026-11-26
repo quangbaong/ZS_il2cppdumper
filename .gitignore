@@ -1,0 +1,17 @@
+# Build artifacts
+Source/**/[Bb]in/
+Source/**/[Oo]bj/
+.vs/
+*.user
+*.suo
+
+# Unintended build executables (keep root published ZS Dumper)
+/*.exe
+/*.pdb
+!/ZS Dumper.exe
+!/ZS Dumper.pdb
+
+# Dump & local test outputs
+/Output/
+/PublishOut/
+*.log
